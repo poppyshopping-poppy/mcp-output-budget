@@ -1,0 +1,27 @@
+{
+  "name": "mcp-output-budget",
+  "version": "0.1.0",
+  "description": "Bound MCP text results by Unicode code points, UTF-8 bytes and estimated tokens.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "exports": "./src/index.mjs",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "example": "node examples/basic.mjs"
+  },
+  "files": [
+    "src",
+    "examples",
+    "README.md",
+    "README.ja.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/poppyshopping-poppy/mcp-output-budget.git"
+  }
+}
